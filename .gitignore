@@ -4,3 +4,6 @@ node_modules/
 Thumbs.db
 test-plugin.mjs
 *.tgz
+提PR日志.txt
+推送日志.txt
+assets/make_icon.py
