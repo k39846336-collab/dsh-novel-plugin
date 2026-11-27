@@ -11,14 +11,17 @@
     "./package.json": "./package.json"
   },
   "files": [
-    "index.js",
-    "cordis.patch.yml",
-    "skills",
-    "locale/*.json",
-    "icon.svg",
-    "README.md",
     "LICENSE",
-    "marketplace-index.json"
+    "README.md",
+    "assets/icon-180.png",
+    "assets/icon-512.png",
+    "cordis.patch.yml",
+    "docs/market-entry.yml",
+    "icon.svg",
+    "index.js",
+    "locale/*.json",
+    "marketplace-index.json",
+    "skills"
   ],
   "keywords": [
     "dsh",
