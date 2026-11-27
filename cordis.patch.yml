@@ -1,0 +1,5 @@
+# bundle 的配置层：profile 选中本 bundle 后，这条行会被插入插件树。
+# id 必须在 profile 内唯一；name 用包名（Node 从 profile 的 node_modules 解析）。
+- insert:
+    - id: novel
+      name: dsh-novel-plugin

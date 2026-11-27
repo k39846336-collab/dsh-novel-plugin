@@ -1,0 +1,51 @@
+{
+  "name": "dsh-novel-plugin",
+  "version": "0.1.0",
+  "private": false,
+  "description": "DSH 小说全流程插件：大纲、章节写作、一致性审查、上架打包。写长篇网文的一站式工具集。",
+  "type": "module",
+  "icon": "./icon.svg",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "skills",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE",
+    "marketplace-index.json"
+  ],
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "novel",
+    "writing",
+    "webnovel",
+    "番茄小说"
+  ],
+  "engines": {
+    "node": ">=20",
+    "dsh": ">=0.2.2-rc.5 <0.3.0-0"
+  },
+  "dsh": {
+    "manifestVersion": 1,
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "author": "dsh-novel-plugin contributors",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/k39846336-collab/dsh-novel-plugin.git"
+  },
+  "homepage": "https://github.com/k39846336-collab/dsh-novel-plugin#readme",
+  "bugs": {
+    "url": "https://github.com/k39846336-collab/dsh-novel-plugin/issues"
+  }
+}

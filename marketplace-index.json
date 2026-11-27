@@ -1,0 +1,27 @@
+{
+  "format": 1,
+  "title": {
+    "zh": "k39846336-collab 的插件",
+    "en": "k39846336-collab plugins"
+  },
+  "description": "中文写作与研究场景的 DSH 插件索引。",
+  "plugins": [
+    {
+      "name": "dsh-novel-plugin",
+      "title": "小说全流程 · Novel Workflow",
+      "description": "写长篇网文的一站式工具集：大纲生成、进度统计、全稿审查、上架打包。附带章节写作与审查技能。",
+      "icon": "icons/dsh-novel-plugin.svg",
+      "author": "k39846336-collab",
+      "homepage": "https://github.com/k39846336-collab/dsh-novel-plugin#readme",
+      "repository": { "url": "https://github.com/k39846336-collab/dsh-novel-plugin" },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1795776000,
+          "source": { "type": "npm" },
+          "engines": { "dsh": ">=0.2.2-rc.5 <0.3.0-0" }
+        }
+      ]
+    }
+  ]
+}
