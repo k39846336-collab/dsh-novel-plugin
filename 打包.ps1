@@ -1,4 +1,4 @@
-# 打 Release 用的 tarball
+﻿# 打 Release 用的 tarball
 #
 # 用法：右键 →「使用 PowerShell 运行」
 # 产出：dsh-novel-plugin-<版本>.tgz（上传到 GitHub Release）

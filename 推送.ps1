@@ -1,4 +1,4 @@
-# 一键推送到 GitHub
+﻿# 一键推送到 GitHub
 #
 # 用法：右键本文件 →「使用 PowerShell 运行」
 #      或者在这个目录打开 PowerShell，执行：
